@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cotações - Vale & Petrobras</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Cotações da Bolsa</h1>
+  <p class="subtitle">Vale (VALE3) e Petrobras (PETR4) — B3</p>
+</header>
+
+<main id="cards">
+  <article class="card" id="card-vale">
+    <div class="card-header">
+      <span class="ticker">VALE3</span>
+      <span class="company">Vale S.A.</span>
+    </div>
+    <div class="price" id="vale-price">--</div>
+    <div class="change" id="vale-change">--</div>
+    <div class="meta" id="vale-meta">Carregando...</div>
+  </article>
+
+  <article class="card" id="card-petr">
+    <div class="card-header">
+      <span class="ticker">PETR4</span>
+      <span class="company">Petrobras</span>
+    </div>
+    <div class="price" id="petr-price">--</div>
+    <div class="change" id="petr-change">--</div>
+    <div class="meta" id="petr-meta">Carregando...</div>
+  </article>
+</main>
+
+<button id="refresh-btn">Atualizar cotações</button>
+<footer>
+  <p>Dados fornecidos por <a href="https://brapi.dev" target="_blank" rel="noopener">brapi.dev</a>. Cotações podem ter atraso.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
